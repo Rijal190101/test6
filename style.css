@@ -1,0 +1,102 @@
+body {
+            font-family: 'Fredoka', sans-serif;
+            position: relative;
+            overflow-x: hidden;
+        }
+        .playful-bg {
+            background-color: #ffe8d6;
+            background-image: radial-gradient(#d8e2dc 1.5px, transparent 1.5px), radial-gradient(#d8e2dc 1.5px, #ffe8d6 1.5px);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+        }
+        .card-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-in-out, padding 0.5s ease-in-out;
+        }
+        .card.active .card-content {
+            max-height: 500px;
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+        }
+        .flip-arrow {
+            transition: transform 0.3s ease-in-out;
+        }
+        .card.active .flip-arrow {
+            transform: rotate(180deg);
+        }
+        .quiz-option:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+        .floating-emoji-container {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .floating-emoji {
+            position: absolute;
+            font-size: 2rem;
+            animation: float-up-down linear infinite;
+            opacity: 0.8;
+            will-change: transform;
+        }
+        @keyframes float-up-down {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0); }
+        }
+        .floating-emoji:nth-child(1) { top: 10%; left: 5%; animation-duration: 4s; animation-delay: 1s; }
+        .floating-emoji:nth-child(2) { top: 30%; left: 80%; animation-duration: 6s; animation-delay: 2s; }
+        .floating-emoji:nth-child(3) { top: 60%; left: 20%; animation-duration: 5s; animation-delay: 3s; }
+        .floating-emoji:nth-child(4) { top: 85%; left: 60%; animation-duration: 7s; animation-delay: 4s; }
+        .floating-emoji:nth-child(5) { top: 50%; left: 40%; animation-duration: 3.5s; animation-delay: 5s; }
+        .floating-emoji:nth-child(6) { top: 20%; left: 90%; animation-duration: 5s; animation-delay: 6s; }
+        .floating-emoji:nth-child(7) { top: 75%; left: 10%; animation-duration: 4.5s; animation-delay: 2.5s; }
+        .floating-emoji:nth-child(8) { top: 45%; left: 70%; animation-duration: 5.5s; animation-delay: 4.5s; }
+        .floating-emoji:nth-child(9) { top: 25%; left: 30%; animation-duration: 6.5s; animation-delay: 1.5s; }
+        .floating-emoji:nth-child(10) { top: 90%; left: 40%; animation-duration: 5.8s; animation-delay: 3.8s; }
+        .floating-emoji:nth-child(11) { top: 5%; left: 50%; animation-duration: 5.2s; animation-delay: 2s; }
+        .floating-emoji:nth-child(12) { top: 95%; left: 85%; animation-duration: 6.1s; animation-delay: 4s; }
+        .floating-emoji:nth-child(13) { top: 35%; left: 15%; animation-duration: 4.9s; animation-delay: 3.2s; }
+        .floating-emoji:nth-child(14) { top: 55%; left: 95%; animation-duration: 4.2s; animation-delay: 1.1s; }
+        .floating-emoji:nth-child(15) { top: 80%; left: 5%; animation-duration: 6.3s; animation-delay: 5.3s; }
+        .floating-emoji:nth-child(16) { top: 15%; left: 75%; animation-duration: 3.8s; animation-delay: 0.8s; }
+        .floating-emoji:nth-child(17) { top: 40%; left: 55%; animation-duration: 5.7s; animation-delay: 3.5s; }
+        .floating-emoji:nth-child(18) { top: 70%; left: 35%; animation-duration: 4.6s; animation-delay: 2.1s; }
+        .floating-emoji:nth-child(19) { top: 8%; left: 65%; animation-duration: 6.9s; animation-delay: 4.9s; }
+        .floating-emoji:nth-child(20) { top: 25%; left: 45%; animation-duration: 5.4s; animation-delay: 2.7s; }
+        .floating-emoji:nth-child(21) { top: 98%; left: 52%; animation-duration: 4.5s; animation-delay: 1.5s; }
+        .floating-emoji:nth-child(22) { top: 5%; left: 95%; animation-duration: 6s; animation-delay: 3.8s; }
+        .floating-emoji:nth-child(23) { top: 75%; left: 88%; animation-duration: 7s; animation-delay: 2s; }
+        .floating-emoji:nth-child(24) { top: 33%; left: 5%; animation-duration: 5.2s; animation-delay: 4.1s; }
+        .floating-emoji:nth-child(25) { top: 62%; left: 12%; animation-duration: 3.7s; animation-delay: 5s; }
+        .floating-emoji:nth-child(26) { top: 18%; left: 22%; animation-duration: 5.8s; animation-delay: 6.2s; }
+        .floating-emoji:nth-child(27) { top: 42%; left: 82%; animation-duration: 6.5s; animation-delay: 2.9s; }
+        .floating-emoji:nth-child(28) { top: 85%; left: 92%; animation-duration: 5.1s; animation-delay: 1.8s; }
+        .floating-emoji:nth-child(29) { top: 68%; left: 70%; animation-duration: 4.3s; animation-delay: 3.6s; }
+        .floating-emoji:nth-child(30) { top: 58%; left: 48%; animation-duration: 6.7s; animation-delay: 5.8s; }
+        .floating-emoji:nth-child(31) { top: 48%; left: 2%; animation-duration: 5.5s; animation-delay: 1.2s; }
+        .floating-emoji:nth-child(32) { top: 82%; left: 25%; animation-duration: 7.2s; animation-delay: 4.7s; }
+        .floating-emoji:nth-child(33) { top: 38%; left: 60%; animation-duration: 4.8s; animation-delay: 2.3s; }
+        .floating-emoji:nth-child(34) { top: 12%; left: 38%; animation-duration: 5.3s; animation-delay: 0.9s; }
+        .floating-emoji:nth-child(35) { top: 28%; left: 78%; animation-duration: 6.8s; animation-delay: 6s; }
+        .floating-emoji:nth-child(36) { top: 90%; left: 18%; animation-duration: 5.6s; animation-delay: 3.1s; }
+        .floating-emoji:nth-child(37) { top: 78%; left: 55%; animation-duration: 4.4s; animation-delay: 2.4s; }
+        .floating-emoji:nth-child(38) { top: 53%; left: 88%; animation-duration: 6.4s; animation-delay: 4.4s; }
+        .floating-emoji:nth-child(39) { top: 22%; left: 58%; animation-duration: 5s; animation-delay: 1.6s; }
+        .floating-emoji:nth-child(40) { top: 7%; left: 28%; animation-duration: 6.6s; animation-delay: 5.6s; }
+        .floating-emoji:nth-child(41) { top: 60%; left: 90%; animation-duration: 4.7s; animation-delay: 3.4s; }
+        .floating-emoji:nth-child(42) { top: 85%; left: 35%; animation-duration: 7.1s; animation-delay: 5.1s; }
+        .floating-emoji:nth-child(43) { top: 15%; left: 8%; animation-duration: 5.9s; animation-delay: 2.6s; }
+        .floating-emoji:nth-child(44) { top: 40%; left: 98%; animation-duration: 6.2s; animation-delay: 4.2s; }
+        .floating-emoji:nth-child(45) { top: 92%; left: 70%; animation-duration: 4.9s; animation-delay: 1.3s; }
+        .floating-emoji:nth-child(46) { top: 30%; left: 4%; animation-duration: 5.4s; animation-delay: 3.7s; }
+        .floating-emoji:nth-child(47) { top: 50%; left: 75%; animation-duration: 6.5s; animation-delay: 5.5s; }
+        .floating-emoji:nth-child(48) { top: 75%; left: 28%; animation-duration: 5.2s; animation-delay: 2.8s; }
+        .floating-emoji:nth-child(49) { top: 25%; left: 95%; animation-duration: 4.1s; animation-delay: 1.9s; }
+        .floating-emoji:nth-child(50) { top: 65%; left: 5%; animation-duration: 7.3s; animation-delay: 6.3s; }

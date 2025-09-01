@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dunia Makhluk Hidup Interaktif</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+
+    <body class="playful-bg">
+    <!-- Emoji container is now correctly placed here -->
+    <div class="floating-emoji-container">
+        <span class="floating-emoji">🦋</span>
+        <span class="floating-emoji">🌱</span>
+        <span class="floating-emoji">⚽</span>
+        <span class="floating-emoji">🌳</span>
+        <span class="floating-emoji">✏️</span>
+        <span class="floating-emoji">🐠</span>
+        <span class="floating-emoji">🚗</span>
+        <span class="floating-emoji">🍎</span>
+        <span class="floating-emoji">☀️</span>
+        <span class="floating-emoji">🐛</span>
+        <span class="floating-emoji">🐦</span>
+        <span class="floating-emoji">🪨</span>
+        <span class="floating-emoji">☁️</span>
+        <span class="floating-emoji">🌈</span>
+        <span class="floating-emoji">🍄</span>
+        <span class="floating-emoji">⭐</span>
+        <span class="floating-emoji">🌸</span>
+        <span class="floating-emoji">🎈</span>
+        <span class="floating-emoji">💧</span>
+        <span class="floating-emoji">🌻</span>
+        <span class="floating-emoji">🐾</span>
+        <span class="floating-emoji">🦢</span>
+        <span class="floating-emoji">🌿</span>
+        <span class="floating-emoji">🐾</span>
+        <span class="floating-emoji">🐝</span>
+        <span class="floating-emoji">🌼</span>
+        <span class="floating-emoji">🌊</span>
+        <span class="floating-emoji">🐸</span>
+        <span class="floating-emoji">🦖</span>
+        <span class="floating-emoji">🍊</span>
+        <span class="floating-emoji">🍞</span>
+        <span class="floating-emoji">🍓</span>
+        <span class="floating-emoji">🥑</span>
+        <span class="floating-emoji">🍔</span>
+        <span class="floating-emoji">🥤</span>
+        <span class="floating-emoji">🍕</span>
+        <span class="floating-emoji">🍜</span>
+        <span class="floating-emoji">🍣</span>
+        <span class="floating-emoji">🍩</span>
+        <span class="floating-emoji">🍪</span>
+        <span class="floating-emoji">🍫</span>
+        <span class="floating-emoji">🍮</span>
+        <span class="floating-emoji">🍭</span>
+        <span class="floating-emoji">🍇</span>
+        <span class="floating-emoji">🍉</span>
+        <span class="floating-emoji">🍒</span>
+        <span class="floating-emoji">🍑</span>
+        <span class="floating-emoji">🥝</span>
+        <span class="floating-emoji">🍍</span>
+        <span class="floating-emoji">🥭</span>
+    </div>
+    <div class="container mx-auto p-4 sm:p-6 md:p-8 relative z-10">
+
+        <!-- Header Section -->
+        <header class="text-center my-8 md:my-12">
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold text-amber-600 drop-shadow-md">Dunia Makhluk Hidup!</h1>
+            <p class="mt-4 text-lg text-slate-600">Ayo kita berpetualang dan belajar bersama!</p>
+        </header>
+
+        <main>
+            <!-- What is a Living Thing? Section -->
+            <section id="pengenalan" class="bg-white rounded-2xl shadow-lg p-6 md:p-8 mb-12 transform hover:scale-[1.01] transition-transform">
+                <h2 class="text-2xl md:text-3xl font-bold text-center text-sky-700 mb-6">Makhluk Hidup vs. Benda Mati</h2>
+                <p class="text-center text-slate-600 mb-8 max-w-2xl mx-auto">
+                    Di sekitar kita, ada banyak sekali benda. Ada yang disebut makhluk hidup, dan ada juga benda mati. Yuk, kita lihat bedanya! Klik ikon di bawah untuk mencari tahu.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="text-center">
+                        <h3 class="text-xl font-semibold text-green-600 mb-4">Ini Makhluk Hidup!</h3>
+                        <div class="flex justify-center gap-4 flex-wrap">
+                            <button data-info="manusia" class="interactive-icon text-5xl p-4 bg-green-100 rounded-full hover:bg-green-200 transition-colors transform hover:-translate-y-1 hover:shadow-lg">🧑</button>
+                            <button data-info="kucing" class="interactive-icon text-5xl p-4 bg-green-100 rounded-full hover:bg-green-200 transition-colors transform hover:-translate-y-1 hover:shadow-lg">🐈</button>
+                            <button data-info="pohon" class="interactive-icon text-5xl p-4 bg-green-100 rounded-full hover:bg-green-200 transition-colors transform hover:-translate-y-1 hover:shadow-lg">🌳</button>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <h3 class="text-xl font-semibold text-red-600 mb-4">Ini Benda Mati!</h3>
+                        <div class="flex justify-center gap-4 flex-wrap">
+                            <button data-info="batu" class="interactive-icon text-5xl p-4 bg-red-100 rounded-full hover:bg-red-200 transition-colors transform hover:-translate-y-1 hover:shadow-lg">🪨</button>
+                            <button data-info="mobil" class="interactive-icon text-5xl p-4 bg-red-100 rounded-full hover:bg-red-200 transition-colors transform hover:-translate-y-1 hover:shadow-lg">🚗</button>
+                            <button data-info="buku" class="interactive-icon text-5xl p-4 bg-red-100 rounded-full hover:bg-red-200 transition-colors transform hover:-translate-y-1 hover:shadow-lg">📖</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="info-box" class="mt-8 text-center bg-sky-50 rounded-lg p-4 h-24 flex items-center justify-center transition-opacity duration-300 opacity-0 transform hover:scale-[1.01] transition-transform">
+                    <p id="info-text" class="text-sky-800 font-medium text-xl"></p>
+                </div>
+            </section>
+
+            <!-- Characteristics Section -->
+            <section id="ciri-ciri" class="mb-12">
+                <h2 class="text-2xl md:text-3xl font-bold text-center text-amber-700 mb-8">4 Ciri Utama Makhluk Hidup</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+                    
+                    <!-- Card 1: Bergerak -->
+                    <div class="card bg-white rounded-2xl shadow-lg cursor-pointer transition-shadow hover:shadow-xl transform hover:scale-[1.02]">
+                        <div class="flex flex-col items-center gap-4 p-6">
+                            <div class="flex items-center justify-center w-36 h-36 rounded-lg text-8xl bg-green-100">
+                                <img src="dua anak berlari.jpg" alt="Gambar untuk Ciri Bergerak" class="w-full h-full object-cover rounded-lg">
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-800">Bisa Bergerak</h3>
+                        </div>
+                        <span class="flip-arrow text-2xl text-amber-500 absolute top-6 right-6">▼</span>
+                        <div class="card-content px-6 text-slate-600">
+                            Semua makhluk hidup bisa bergerak dengan caranya sendiri.
+                            <ul class="list-disc list-inside mt-2 space-y-1">
+                                <li><b>Manusia</b> bisa berlari dan melompat.</li>
+                                <li><b>Ikan</b> berenang di dalam air.</li>
+                                <li><b>Burung</b> terbang tinggi di angkasa.</li>
+                                <li><b>Tumbuhan</b> bergerak mengikuti arah cahaya matahari.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Memerlukan Makanan -->
+                    <div class="card bg-white rounded-2xl shadow-lg cursor-pointer transition-shadow hover:shadow-xl transform hover:scale-[1.02]">
+                        <div class="flex flex-col items-center gap-4 p-6">
+                            <div class="flex items-center justify-center w-36 h-36 rounded-lg text-8xl bg-amber-100">
+                                <img src="Makan bersama.jpg" alt="Gambar untuk Ciri Butuh Makanan" class="w-full h-full object-cover rounded-lg">
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-800">Butuh Makanan</h3>
+                        </div>
+                        <span class="flip-arrow text-2xl text-amber-500 absolute top-6 right-6">▼</span>
+                        <div class="card-content px-6 text-slate-600">
+                            Untuk punya tenaga, makhluk hidup harus makan dan minum.
+                             <ul class="list-disc list-inside mt-2 space-y-1">
+                                <li><b>Kita</b> makan nasi dan sayur agar sehat dan kuat.</li>
+                                <li><b>Sapi</b> makan rumput untuk menghasilkan susu.</li>
+                                <li><b>Tumbuhan</b> "makan" air dan sari dari tanah.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Bernapas -->
+                    <div class="card bg-white rounded-2xl shadow-lg cursor-pointer transition-shadow hover:shadow-xl transform hover:scale-[1.02]">
+                        <div class="flex flex-col items-center gap-4 p-6">
+                            <div class="flex items-center justify-center w-36 h-36 rounded-lg text-8xl bg-sky-100">
+                                <img src="Bernafas.jpg" alt="Gambar untuk Ciri Bernapas" class="w-full h-full object-cover rounded-lg">
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-800">Bisa Bernapas</h3>
+                        </div>
+                        <span class="flip-arrow text-2xl text-amber-500 absolute top-6 right-6">▼</span>
+                        <div class="card-content px-6 text-slate-600">
+                           Kita semua butuh udara untuk hidup, itu namanya bernapas.
+                            <ul class="list-disc list-inside mt-2 space-y-1">
+                                <li><b>Kita</b> bernapas menggunakan hidung untuk menghirup udara.</li>
+                                <li><b>Ikan</b> yang hidup di air bernapas dengan insang.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Tumbuh -->
+                    <div class="card bg-white rounded-2xl shadow-lg cursor-pointer transition-shadow hover:shadow-xl transform hover:scale-[1.02]">
+                        <div class="flex flex-col items-center gap-4 p-6">
+                            <div class="flex items-center justify-center w-36 h-36 rounded-lg text-8xl bg-lime-100">
+                                <img src="Pertumbuhan Manusia.jpg" alt="Gambar untuk Ciri Tumbuh" class="w-full h-full object-cover rounded-lg">
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-800">Mengalami Pertumbuhan</h3>
+                        </div>
+                        <span class="flip-arrow text-2xl text-amber-500 absolute top-6 right-6">▼</span>
+                        <div class="card-content px-6 text-slate-600">
+                            Makhluk hidup selalu berubah menjadi lebih besar atau lebih tinggi.
+                             <ul class="list-disc list-inside mt-2 space-y-1">
+                                <li><b>Kamu</b> dulu bayi, sekarang sudah besar dan pintar!</li>
+                                <li><b>Anak ayam</b> menetas dari telur lalu tumbuh jadi ayam dewasa.</li>
+                                <li><b>Biji</b> kecil bisa tumbuh menjadi pohon yang sangat besar.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Quiz Section -->
+            <section id="kuis" class="bg-white rounded-2xl shadow-lg p-6 md:p-8 transform hover:scale-[1.01] transition-transform">
+                <h2 class="text-2xl md:text-3xl font-bold text-center text-sky-700 mb-2">Ayo Main Tebak-tebakan!</h2>
+                <div class="text-center text-lg font-semibold text-slate-700 mb-4">
+                    Skor: <span id="current-score">0</span> / 26
+                </div>
+                <p class="text-center text-slate-600 mb-8 max-w-2xl mx-auto">
+                    Lihat gambar di bawah ini. Coba tebak, apakah ini makhluk hidup atau benda mati?
+                </p>
+                <div class="quiz-container bg-amber-100 rounded-lg p-6 max-w-md mx-auto text-center shadow-inner">
+                    <div id="quiz-image" class="text-8xl mb-4"></div>
+                    <p id="quiz-question" class="text-xl font-semibold mb-6"></p>
+                    <div class="flex justify-center gap-4">
+                        <button id="btn-hidup" class="quiz-option bg-green-500 text-white font-bold py-3 px-8 rounded-lg shadow-md hover:bg-green-600 transition transform hover:-translate-y-1">Makhluk Hidup</button>
+                        <button id="btn-mati" class="quiz-option bg-red-500 text-white font-bold py-3 px-8 rounded-lg shadow-md hover:bg-red-600 transition transform hover:-translate-y-1">Benda Mati</button>
+                    </div>
+                    <div id="quiz-feedback" class="mt-6 text-lg font-medium h-12"></div>
+                    <button id="btn-next" class="hidden bg-sky-500 text-white font-bold py-2 px-6 rounded-lg shadow-md hover:bg-sky-600 transition transform hover:-translate-y-1 mt-2">Lanjut!</button>
+                </div>
+            </section>
+        </main>
+
+    </div>
